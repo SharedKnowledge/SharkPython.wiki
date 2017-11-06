@@ -32,7 +32,7 @@ Knowledge contains [Vocabulary][6], [InfoData][11] and
 [6]: https://github.com/SharedKnowledge/SharkPython/blob/master/shark-python/Vocabulary.py
 [7]: https://github.com/SharedKnowledge/SharkPython/blob/master/shark-python/SemanticNet.py
 [8]: https://github.com/SharedKnowledge/SharkPython/blob/master/shark-python/PredicateSemanticTag.py
-[9]: https://github.com/SharedKnowledge/SharkPython/blob/master/shark-python/Knowledge Base.py
+[9]: https://github.com/SharedKnowledge/SharkPython/blob/master/shark-python/KnowledgeBase.py
 [10]: https://github.com/SharedKnowledge/SharkPython/blob/master/shark-python/Knowledge.py
 [11]: https://github.com/SharedKnowledge/SharkPython/blob/master/shark-python/InfoData.py
 [12]: https://github.com/SharedKnowledge/SharkPython/blob/master/shark-python/InfoContent.py
