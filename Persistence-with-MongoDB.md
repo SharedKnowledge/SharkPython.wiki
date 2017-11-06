@@ -7,5 +7,5 @@ MongoDB is used as the persistence for SharkPython. There are two possible ways 
 
 
 
-[1]: https://github.com/SharedKnowledge/SharkPython/blob/master/shark-python/TestMongoDB.py
+[1]: https://github.com/SharedKnowledge/SharkPython/blob/master/shark-python/tests/TestMongoDB.py
 [2]: https://github.com/SharedKnowledge/SharkPython/blob/master/shark-python/MongoHelper.py
