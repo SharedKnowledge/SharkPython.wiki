@@ -1,4 +1,4 @@
-##Semantic Tags
+## Semantic Tags
 Every piece of information in ASIP is stored with metadata. Semantic Tags are like words, which are used for describing metadata. There are 4 different types of Semantic Tags in the implementation: 
 
 - [ ] [Normal Semantic Tags][1] are used for describing the Topic and the Type of information
@@ -12,10 +12,10 @@ Each Semantic Tag has one or multiple Subject Identifiers, a name and a unique I
 
 All known Semantic Tags of a peer are forming the [Vocabulary][6] of the Peer. 
 
-##Semantic Nets
+## Semantic Nets
 Semantic Tags are nearly always stored wihtin a [SemanticNet][7]. A Semantic Net is a container for Semantic Tags. This container can additionally include multiple [Predicate Semantic Tags][8] for describing the relation between the Semantic Tags. Each type of Semantic Tag has its own special type of Semantic Net. For example in a Peer Semantic Net, only Peer Semantic Tags can be stored in it. 
 
-##Knowledge and Knowledge Base
+## Knowledge and Knowledge Base
 The [Knowledge Base][9] is the most important class of SharkPython. It contains all known Tags, Semantic Nets and Predicates of the Peer and offers methods for inserting new Knowledge into the Knowledge Base and exposing an interest. The Knowledge Base has only one attribute, the [Knowledge][10]. 
 
 
