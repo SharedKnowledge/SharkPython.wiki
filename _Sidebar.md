@@ -13,7 +13,8 @@
 
 
 
-[1]: 
-[1]: 
-[1]: 
-[1]: 
+[1]: ./Home
+[2]: ./Setup-Guide
+[3]: ./Structures
+[4]: ./Persistence-with-MongoDB
+[5]: ./Methods-of-the-Knowledge-Base
